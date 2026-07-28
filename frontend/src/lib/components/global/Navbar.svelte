@@ -33,6 +33,12 @@
 			primary: true,
 		},
 		{
+			name: 'BuiltByBit',
+			icon: 'integration_instructions',
+			href: '/builtbybit',
+			primary: false,
+		},
+		{
 			name: 'API keys',
 			icon: 'lock_open',
 			href: '/api-keys',

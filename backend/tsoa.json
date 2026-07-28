@@ -29,6 +29,7 @@
     }
   },
   "routes": {
+    "multerOpts": {},
     "routesDir": "src/tsoa-generated",
     "authenticationModule": "src/routers/public/authentication.ts"
   }

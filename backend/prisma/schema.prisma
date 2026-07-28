@@ -26,6 +26,37 @@ model User {
   logs     Log[]
 
   apiKeys ApiKey[]
+
+  builtByBitProducts BuiltByBitProduct[]
+}
+
+model BuiltByBitProduct {
+  id Int @id @default(autoincrement())
+
+  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId Int
+
+  name String
+
+  resourceId String
+
+  secret String @unique @db.VarChar(64)
+
+  licenseScope String?
+
+  ipLimit Int?
+
+  expirationDays Int?
+
+  validationPoints Int?
+  validationLimit  Int?
+
+  replenishAmount   Int?
+  replenishInterval ReplenishInterval?
+
+  createdAt DateTime @default(now())
+
+  @@unique([userId, resourceId])
 }
 
 enum ReplenishInterval {

@@ -4,12 +4,14 @@ import { apiKeyRouter } from "./apiKey";
 import { authRouter } from "./auth";
 import { licenseRouter } from "./license";
 import { logsRouter } from "./logs";
+import {builtByBitRouter} from "./builtByBit";
 
 export const appRouter = router({
   auth: authRouter,
   license: licenseRouter,
   logs: logsRouter,
   apiKey: apiKeyRouter,
+  builtByBit: builtByBitRouter
 });
 
 export type AppRouter = typeof appRouter;

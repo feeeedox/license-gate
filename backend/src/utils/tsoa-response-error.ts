@@ -34,7 +34,11 @@ export function tsoaErrorHandler(
         ? 401
         : err.type === "internal-server-error"
         ? 500
-        : 400;
+        : err.type === "invalid-secret"
+        ? 401
+        : err.type === "invalid-request"
+        ? 422
+        : 400
 
     return res.status(statusCode).json({
       error: err.type,

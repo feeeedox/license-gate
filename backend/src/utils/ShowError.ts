@@ -4,6 +4,8 @@ export type ShowErrorType =
   | "unauthorized"
   | "invalid-schema"
   | "google-auth-error"
+  | "invalid-secret"
+  | "invalid-request"
   | "email-already-in-use"
   | "no-account-for-google-email"
   | "invalid-token"

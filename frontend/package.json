@@ -48,5 +48,10 @@
 		"node-rsa": "^1.1.1",
 		"superjson": "^1.12.2",
 		"svelte-persisted-store": "^0.9.1"
+	},
+	"allowScripts": {
+		"@sveltejs/kit@1.30.3": true,
+		"esbuild@0.17.15": true,
+		"svelte-preprocess@5.0.3": true
 	}
 }
